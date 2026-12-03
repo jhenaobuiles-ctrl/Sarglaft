@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T08:33:40.880Z",
+  "generado": "2026-12-03T13:09:58.229Z",
   "normalizacion": {
     "version": 1,
     "casos": [
@@ -71,11 +71,11 @@
       "vinculante": true,
       "toleranciaDias": 30,
       "archivo": "onu.json",
-      "fechaPublicacion": "2026-12-02",
+      "fechaPublicacion": "2026-12-03",
       "registros": 1008,
       "bytes": 481025,
-      "sha256": "eea8f020ff1480dc984911409c2c47a3bb7b478cd036f492cf6b35a184b0b245",
-      "actualizado": "2026-12-02T08:33:07.056Z",
+      "sha256": "0f80ed31e7c5f7ec481f2ebdbdf982089f3c2d0b505574c43ea8062d39ac41e9",
+      "actualizado": "2026-12-03T13:09:26.795Z",
       "estado": "ok"
     },
     {
@@ -86,11 +86,11 @@
       "vinculante": false,
       "toleranciaDias": 30,
       "archivo": "ofac_sdn.json",
-      "fechaPublicacion": "2026-11-23",
-      "registros": 19629,
-      "bytes": 6845740,
-      "sha256": "e05b162169bf9c8cf9bda59c89f9e5dfc901af45b146430b5d62f0e48d6809ba",
-      "actualizado": "2026-12-02T08:33:11.348Z",
+      "fechaPublicacion": "2026-12-02",
+      "registros": 19630,
+      "bytes": 6846025,
+      "sha256": "63f52e9c61bffd8ade4dd89c45951917ee9c0e6af21e87d585490c30c9ea1315",
+      "actualizado": "2026-12-03T13:09:28.443Z",
       "estado": "ok"
     },
     {
@@ -104,8 +104,8 @@
       "fechaPublicacion": "2026-11-04",
       "registros": 486,
       "bytes": 349528,
-      "sha256": "61292623151e925e81de7ce682ba58952f7b16b975142221c727607f494afc1b",
-      "actualizado": "2026-12-02T08:33:12.165Z",
+      "sha256": "594468fc4a042aa77e6c89cdfc7235d35ee3bb12e809d8260b0650d43507175f",
+      "actualizado": "2026-12-03T13:09:28.666Z",
       "estado": "ok"
     },
     {
@@ -119,8 +119,8 @@
       "fechaPublicacion": "2026-11-27",
       "registros": 6303,
       "bytes": 1980485,
-      "sha256": "dc2c1c3254e883ef031b4d7e9f942906ac144a8b9573e893d3e8d95f2fd53913",
-      "actualizado": "2026-12-02T08:33:16.273Z",
+      "sha256": "0c9cd8c817a625dcf974054f41efbec693513de2900c5ca6ede6f4a7e5230b8a",
+      "actualizado": "2026-12-03T13:09:34.370Z",
       "estado": "ok"
     },
     {
@@ -134,8 +134,8 @@
       "fechaPublicacion": "2026-12-02",
       "registros": 6475,
       "bytes": 4291770,
-      "sha256": "31e9e08639b9d476646bb3d4365e0365ce2646b4402365f989d532b831ccf19f",
-      "actualizado": "2026-12-02T08:33:40.880Z",
+      "sha256": "14770eecf283396010b40ba997adabe66d3fd520ddc06f2286cc158893957381",
+      "actualizado": "2026-12-03T13:09:58.229Z",
       "estado": "ok"
     }
   ]
