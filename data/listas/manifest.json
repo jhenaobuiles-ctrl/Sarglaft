@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T19:05:34.903Z",
+  "generado": "2026-12-08T01:26:54.985Z",
   "normalizacion": {
     "version": 1,
     "casos": [
@@ -71,11 +71,11 @@
       "vinculante": true,
       "toleranciaDias": 30,
       "archivo": "onu.json",
-      "fechaPublicacion": "2026-12-06",
+      "fechaPublicacion": "2026-12-08",
       "registros": 1008,
       "bytes": 481025,
-      "sha256": "17982f9fa1602dabbd72daf4762da3635d959936e2aca57fd23fa1322ae48a6c",
-      "actualizado": "2026-12-06T19:05:05.423Z",
+      "sha256": "15c327c30a69de61bcb476ddad7a2b5f13402ba45a93858e73501b9ecb116036",
+      "actualizado": "2026-12-08T01:26:28.495Z",
       "estado": "ok"
     },
     {
@@ -86,11 +86,11 @@
       "vinculante": false,
       "toleranciaDias": 30,
       "archivo": "ofac_sdn.json",
-      "fechaPublicacion": "2026-12-02",
-      "registros": 19630,
-      "bytes": 6846025,
-      "sha256": "38a8059441767707ff08b2dfc08f9f89bfc55c0fab8c773299e60bfd20a51e73",
-      "actualizado": "2026-12-06T19:05:07.057Z",
+      "fechaPublicacion": "2026-12-07",
+      "registros": 19567,
+      "bytes": 6834581,
+      "sha256": "41c14fdf9ca22613d0758120e74fbbf3595eb39ba878c2967fba1a289bae1768",
+      "actualizado": "2026-12-08T01:26:30.361Z",
       "estado": "ok"
     },
     {
@@ -104,8 +104,8 @@
       "fechaPublicacion": "2026-11-04",
       "registros": 486,
       "bytes": 349528,
-      "sha256": "fd45bc9fdacce6ae5efdfbf97e4ff5d100a2dc22f332b4a7aad7966d36417dff",
-      "actualizado": "2026-12-06T19:05:07.291Z",
+      "sha256": "5588410a161d6d7ca32c5e42cd3639ff5d7a05827b839c52c406baf5e4fced1a",
+      "actualizado": "2026-12-08T01:26:30.584Z",
       "estado": "ok"
     },
     {
@@ -116,11 +116,11 @@
       "vinculante": false,
       "toleranciaDias": 60,
       "archivo": "ue.json",
-      "fechaPublicacion": "2026-11-27",
-      "registros": 6303,
-      "bytes": 1980485,
-      "sha256": "a1154a4a25510d8741ee60c9f47ca737971e59406a5b21186110a613d9014675",
-      "actualizado": "2026-12-06T19:05:12.757Z",
+      "fechaPublicacion": "2026-12-07",
+      "registros": 6447,
+      "bytes": 2013296,
+      "sha256": "5e389f52b4436bb33eee04c3a5d60ad54fa95257f1d8990a752f6b086877e9f7",
+      "actualizado": "2026-12-08T01:26:33.914Z",
       "estado": "ok"
     },
     {
@@ -131,11 +131,11 @@
       "vinculante": false,
       "toleranciaDias": 45,
       "archivo": "uk.json",
-      "fechaPublicacion": "2026-12-02",
+      "fechaPublicacion": "2026-12-07",
       "registros": 6475,
       "bytes": 4291770,
-      "sha256": "3069f93fd6874c7786e7fa138cf02d541ec7bab7f7f7561f3e8c58d4caab0531",
-      "actualizado": "2026-12-06T19:05:34.903Z",
+      "sha256": "7fbabb79ee2f92d2c09aed735ceacf00484c7c6f6a3fa54eb09096768146f78f",
+      "actualizado": "2026-12-08T01:26:54.985Z",
       "estado": "ok"
     }
   ]
