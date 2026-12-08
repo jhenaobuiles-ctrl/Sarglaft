@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T01:26:54.985Z",
+  "generado": "2026-12-08T22:15:14.829Z",
   "normalizacion": {
     "version": 1,
     "casos": [
@@ -74,8 +74,8 @@
       "fechaPublicacion": "2026-12-08",
       "registros": 1008,
       "bytes": 481025,
-      "sha256": "15c327c30a69de61bcb476ddad7a2b5f13402ba45a93858e73501b9ecb116036",
-      "actualizado": "2026-12-08T01:26:28.495Z",
+      "sha256": "ae0d6e5c7bcea00be989320dd3de2169290a9a2baa334a252684a3b10fabe060",
+      "actualizado": "2026-12-08T22:14:47.477Z",
       "estado": "ok"
     },
     {
@@ -86,11 +86,11 @@
       "vinculante": false,
       "toleranciaDias": 30,
       "archivo": "ofac_sdn.json",
-      "fechaPublicacion": "2026-12-07",
-      "registros": 19567,
-      "bytes": 6834581,
-      "sha256": "41c14fdf9ca22613d0758120e74fbbf3595eb39ba878c2967fba1a289bae1768",
-      "actualizado": "2026-12-08T01:26:30.361Z",
+      "fechaPublicacion": "2026-12-08",
+      "registros": 19600,
+      "bytes": 6845403,
+      "sha256": "8fd7834871739ebf7911466934c1a8e1277a4e904c261b6b7cf5e49a84c71507",
+      "actualizado": "2026-12-08T22:14:49.385Z",
       "estado": "ok"
     },
     {
@@ -104,8 +104,8 @@
       "fechaPublicacion": "2026-11-04",
       "registros": 486,
       "bytes": 349528,
-      "sha256": "5588410a161d6d7ca32c5e42cd3639ff5d7a05827b839c52c406baf5e4fced1a",
-      "actualizado": "2026-12-08T01:26:30.584Z",
+      "sha256": "66a80d1ad07329a91404a40c4e5c9b2b6a7a4a374181df0d55890659205763a0",
+      "actualizado": "2026-12-08T22:14:49.593Z",
       "estado": "ok"
     },
     {
@@ -119,8 +119,8 @@
       "fechaPublicacion": "2026-12-07",
       "registros": 6447,
       "bytes": 2013296,
-      "sha256": "5e389f52b4436bb33eee04c3a5d60ad54fa95257f1d8990a752f6b086877e9f7",
-      "actualizado": "2026-12-08T01:26:33.914Z",
+      "sha256": "ba6e8a5ed5f120ca2bb59e86dbc48e4dfe6cebca7d1da461a8faa59352d3f984",
+      "actualizado": "2026-12-08T22:14:52.898Z",
       "estado": "ok"
     },
     {
@@ -134,8 +134,8 @@
       "fechaPublicacion": "2026-12-07",
       "registros": 6475,
       "bytes": 4291770,
-      "sha256": "7fbabb79ee2f92d2c09aed735ceacf00484c7c6f6a3fa54eb09096768146f78f",
-      "actualizado": "2026-12-08T01:26:54.985Z",
+      "sha256": "0b5a8b5cea0e5e1dc99b9e633181381705666e8b41998ab1c3f79209d8c6e179",
+      "actualizado": "2026-12-08T22:15:14.829Z",
       "estado": "ok"
     }
   ]
