@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T04:13:46.084Z",
+  "generado": "2026-12-12T03:59:39.922Z",
   "normalizacion": {
     "version": 1,
     "casos": [
@@ -71,11 +71,11 @@
       "vinculante": true,
       "toleranciaDias": 30,
       "archivo": "onu.json",
-      "fechaPublicacion": "2026-12-11",
+      "fechaPublicacion": "2026-12-12",
       "registros": 1008,
       "bytes": 481923,
-      "sha256": "8a0f354386ca45d3c90d8d407d8500ffb5b54a504c5af50934b62cb48490c7b1",
-      "actualizado": "2026-12-11T04:13:10.129Z",
+      "sha256": "d0b93e2202d0e2bb4233268127bae14188b6e5e35974d46e547a9482a10da07d",
+      "actualizado": "2026-12-12T03:59:01.360Z",
       "estado": "ok"
     },
     {
@@ -89,8 +89,8 @@
       "fechaPublicacion": "2026-12-10",
       "registros": 19635,
       "bytes": 6860385,
-      "sha256": "67e3a57c25113351241b6f6900cebde1378f6b1fdda3a18d1920c4c9a8cabe1a",
-      "actualizado": "2026-12-11T04:13:12.738Z",
+      "sha256": "ef13d368ea66879aa0511cc053fd9ece9cbd8e600b0e967e2491efd6d66bfbf0",
+      "actualizado": "2026-12-12T03:59:03.827Z",
       "estado": "ok"
     },
     {
@@ -104,8 +104,8 @@
       "fechaPublicacion": "2026-11-04",
       "registros": 486,
       "bytes": 349528,
-      "sha256": "770476dc7a0018e0c02aaa6334ab5005a281ad5b0a7c9558b0fbef2303b09db0",
-      "actualizado": "2026-12-11T04:13:12.977Z",
+      "sha256": "e70861603871c761c09e96de9eac4dd835c21d8e70e83e65b7f462ecca1c44ea",
+      "actualizado": "2026-12-12T03:59:04.069Z",
       "estado": "ok"
     },
     {
@@ -119,8 +119,8 @@
       "fechaPublicacion": "2026-12-10",
       "registros": 6443,
       "bytes": 2011515,
-      "sha256": "fc09c86e2b1f6ea0aebeec70c5ea1e9ea7d57cb208ebc92b9f553eda8fcc38c3",
-      "actualizado": "2026-12-11T04:13:17.684Z",
+      "sha256": "a7f23ebba97d203f2096806d3f7a45019d313dd81afaaf1d080e5af787ac628e",
+      "actualizado": "2026-12-12T03:59:08.238Z",
       "estado": "ok"
     },
     {
@@ -131,11 +131,11 @@
       "vinculante": false,
       "toleranciaDias": 45,
       "archivo": "uk.json",
-      "fechaPublicacion": "2026-12-09",
+      "fechaPublicacion": "2026-12-11",
       "registros": 6475,
-      "bytes": 4291770,
-      "sha256": "cd96fd65cc963a76c5252b1e4d6edf48ee88c064c70baec2fd49f22ed5350a45",
-      "actualizado": "2026-12-11T04:13:46.083Z",
+      "bytes": 4292335,
+      "sha256": "48337b9dee04e635af0da2372a00b6e294ad9830d37947d53453d49141b0a96b",
+      "actualizado": "2026-12-12T03:59:39.922Z",
       "estado": "ok"
     }
   ]
