@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T16:39:20.577Z",
+  "generado": "2026-12-19T15:44:25.354Z",
   "normalizacion": {
     "version": 1,
     "casos": [
@@ -71,11 +71,11 @@
       "vinculante": true,
       "toleranciaDias": 30,
       "archivo": "onu.json",
-      "fechaPublicacion": "2026-12-18",
+      "fechaPublicacion": "2026-12-19",
       "registros": 1008,
       "bytes": 481923,
-      "sha256": "ac3516c40640fa348f35bdc6dd773ecd2f3096e32cb9d8b41ca86e932452b8e1",
-      "actualizado": "2026-12-18T16:38:08.850Z",
+      "sha256": "1a8b4b7ef75aeabe0d6678350dc484ce44a646b06390c25ae76913d224a4c2f2",
+      "actualizado": "2026-12-19T15:43:24.993Z",
       "estado": "ok"
     },
     {
@@ -89,8 +89,8 @@
       "fechaPublicacion": "2026-12-18",
       "registros": 19635,
       "bytes": 6866765,
-      "sha256": "d16a0410db62922cc39c48ba294e760cac652f21128c1b2ed98edc72ef0ef9f3",
-      "actualizado": "2026-12-18T16:38:12.734Z",
+      "sha256": "d82603bb93132b3f8fb48c73bc011989a8b9481747bf10e02be25f29e145bc16",
+      "actualizado": "2026-12-19T15:43:26.899Z",
       "estado": "ok"
     },
     {
@@ -104,8 +104,8 @@
       "fechaPublicacion": "2026-11-04",
       "registros": 486,
       "bytes": 349528,
-      "sha256": "61712345e67de9bc35f1f45b131b390f11ee8c044027e4d0150c808b06fd23ab",
-      "actualizado": "2026-12-18T16:38:13.755Z",
+      "sha256": "7ed12d9312f7b2dd96285442d9f13d093b0a3dfe2f8af318c4091bd1dc9c942b",
+      "actualizado": "2026-12-19T15:43:27.116Z",
       "estado": "ok"
     },
     {
@@ -123,7 +123,7 @@
       "actualizado": "2026-12-16T20:11:18.858Z",
       "estado": "obsoleto",
       "error": "no se pudo descargar https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw: fetch failed",
-      "ultimoIntento": "2026-12-18T16:38:47.866Z"
+      "ultimoIntento": "2026-12-19T15:44:02.366Z"
     },
     {
       "id": "uk",
@@ -136,8 +136,8 @@
       "fechaPublicacion": "2026-12-17",
       "registros": 6479,
       "bytes": 4296018,
-      "sha256": "7bbb381dabfaca2c6dad47901415ae5d465c68b7d4ad8a1f51b8525e0d42d391",
-      "actualizado": "2026-12-18T16:39:20.577Z",
+      "sha256": "56afa94d80720bd858e25f99c0a2e900a5baeac1ef6948fb05779104ee35546a",
+      "actualizado": "2026-12-19T15:44:25.353Z",
       "estado": "ok"
     }
   ]
