@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T15:59:20.977Z",
+  "generado": "2026-12-21T20:06:23.158Z",
   "normalizacion": {
     "version": 1,
     "casos": [
@@ -74,8 +74,8 @@
       "fechaPublicacion": "2026-12-20",
       "registros": 1008,
       "bytes": 481923,
-      "sha256": "350b8b38217cdb4b8f3cc93658f3a74553ec76608cb447ba039fa2c4d93deccc",
-      "actualizado": "2026-12-20T15:58:19.818Z",
+      "sha256": "f4d5c5d97979a6785c8cae23aec26bbd2b0f2efee4b7732a5e719b66e016fc3b",
+      "actualizado": "2026-12-21T20:05:47.241Z",
       "estado": "ok"
     },
     {
@@ -89,8 +89,8 @@
       "fechaPublicacion": "2026-12-18",
       "registros": 19635,
       "bytes": 6866765,
-      "sha256": "aa850ea93916bc9bd804d838ac537938811a71d075639850167b40953d82585a",
-      "actualizado": "2026-12-20T15:58:22.303Z",
+      "sha256": "19cfb129bbdfa341c5ec4b2875e2f7f3442676f690c477c8ccf0d2966274c389",
+      "actualizado": "2026-12-21T20:05:49.778Z",
       "estado": "ok"
     },
     {
@@ -104,8 +104,8 @@
       "fechaPublicacion": "2026-11-04",
       "registros": 486,
       "bytes": 349528,
-      "sha256": "d5cfd771379752cdac90291d2161c841f1c5bb696b6e09c51f7310108d897f18",
-      "actualizado": "2026-12-20T15:58:22.532Z",
+      "sha256": "282f4a7b1dbb075313af13353e0f1f1a862c7abe5feff5872dad695c82fcfd9d",
+      "actualizado": "2026-12-21T20:05:50.024Z",
       "estado": "ok"
     },
     {
@@ -119,11 +119,9 @@
       "fechaPublicacion": "2026-12-16",
       "registros": 8009,
       "bytes": 2506783,
-      "sha256": "82500edc296677fe90ebe3f3f5a3a71834c134f446956c3832eb37be286680a8",
-      "actualizado": "2026-12-16T20:11:18.858Z",
-      "estado": "obsoleto",
-      "error": "no se pudo descargar https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw: fetch failed",
-      "ultimoIntento": "2026-12-20T15:58:54.159Z"
+      "sha256": "e685c18fd2cba7e52fc66ad6cf76dfb3ece5cecc6bda1438bc2e1f363eb1772b",
+      "actualizado": "2026-12-21T20:05:54.232Z",
+      "estado": "ok"
     },
     {
       "id": "uk",
@@ -136,8 +134,8 @@
       "fechaPublicacion": "2026-12-17",
       "registros": 6479,
       "bytes": 4296018,
-      "sha256": "f8915820f36c762ae6879789e6597577c3f2cc471d03ff991012d647e13636a9",
-      "actualizado": "2026-12-20T15:59:20.976Z",
+      "sha256": "df6551d2d2b12d03f899d193504c2ed7de7db95f5b2395b04fe56150c66ab328",
+      "actualizado": "2026-12-21T20:06:23.158Z",
       "estado": "ok"
     }
   ]
