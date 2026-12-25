@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T17:35:39.208Z",
+  "generado": "2026-12-25T17:30:55.607Z",
   "normalizacion": {
     "version": 1,
     "casos": [
@@ -71,11 +71,11 @@
       "vinculante": true,
       "toleranciaDias": 30,
       "archivo": "onu.json",
-      "fechaPublicacion": "2026-12-24",
+      "fechaPublicacion": "2026-12-25",
       "registros": 1008,
       "bytes": 482088,
-      "sha256": "60f7d90c37c385026332d703501a31425eea8e104d0a4be37cb8312fee2bbe56",
-      "actualizado": "2026-12-24T17:34:58.090Z",
+      "sha256": "9d2ac1436b49ac5d50762eba2c0ac37f892808a5c9ed34e4b736d001defa015c",
+      "actualizado": "2026-12-25T17:30:20.166Z",
       "estado": "ok"
     },
     {
@@ -89,8 +89,8 @@
       "fechaPublicacion": "2026-12-18",
       "registros": 19635,
       "bytes": 6866765,
-      "sha256": "6187aad0f616c126a5885632af6b8651119ce7a7e05328bcd900f2cbc945d131",
-      "actualizado": "2026-12-24T17:35:00.694Z",
+      "sha256": "5f8c1959fdc87a18126091fd0c69754db0f35345f24b1c2b6954553b7491534a",
+      "actualizado": "2026-12-25T17:30:25.371Z",
       "estado": "ok"
     },
     {
@@ -104,8 +104,8 @@
       "fechaPublicacion": "2026-11-04",
       "registros": 486,
       "bytes": 349528,
-      "sha256": "ba4bc075d04ac88119ec442412629d54776e4a1ac3ef084354aa17bf60acc6ae",
-      "actualizado": "2026-12-24T17:35:07.427Z",
+      "sha256": "d9a303895e0ef3a3f789cdc2492145801abe0b9a950acc606b6bf313fbfe2081",
+      "actualizado": "2026-12-25T17:30:26.244Z",
       "estado": "ok"
     },
     {
@@ -119,8 +119,8 @@
       "fechaPublicacion": "2026-12-16",
       "registros": 8009,
       "bytes": 2506783,
-      "sha256": "fc90bd73ee3c176e89a11b7ccd875ea75624fa4d896c2d0dbea28514faabd05a",
-      "actualizado": "2026-12-24T17:35:11.835Z",
+      "sha256": "ce894ed7d780de08dab4a6e2e02133cfc7e9115156c4c7b4a28b52f6e9a8b265",
+      "actualizado": "2026-12-25T17:30:31.706Z",
       "estado": "ok"
     },
     {
@@ -134,8 +134,8 @@
       "fechaPublicacion": "2026-12-23",
       "registros": 6478,
       "bytes": 4295713,
-      "sha256": "8c930594c15fe3e1940fb033ac99e42b7c0bf35aa0618b82c633544b98184d02",
-      "actualizado": "2026-12-24T17:35:39.208Z",
+      "sha256": "4685c8282ab6e100b41b53ed75368321930f3b0c8e7419abc469c79f74d46bb4",
+      "actualizado": "2026-12-25T17:30:55.607Z",
       "estado": "ok"
     }
   ]
