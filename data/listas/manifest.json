@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T17:17:37.567Z",
+  "generado": "2026-12-28T21:24:26.289Z",
   "normalizacion": {
     "version": 1,
     "casos": [
@@ -74,8 +74,8 @@
       "fechaPublicacion": "2026-12-27",
       "registros": 1008,
       "bytes": 482088,
-      "sha256": "499bb2f9282a9ccd75c7200d62f8e0de36d3713e5829b5db83dc912fc3585015",
-      "actualizado": "2026-12-27T17:17:06.592Z",
+      "sha256": "8275c94949ff4b56afb80621057719567508520052d14ab7fba0a40a0ea97143",
+      "actualizado": "2026-12-28T21:23:46.965Z",
       "estado": "ok"
     },
     {
@@ -89,8 +89,8 @@
       "fechaPublicacion": "2026-12-18",
       "registros": 19635,
       "bytes": 6866765,
-      "sha256": "aabc858ae08150b7c6babf79edffcd62594b9ad07f45d48ca70bc72ee77cd4bb",
-      "actualizado": "2026-12-27T17:17:09.248Z",
+      "sha256": "df9ddcbc170a45534539b032a0fe5d98ff9bee1853fd5d2d3ac623b2799fc35c",
+      "actualizado": "2026-12-28T21:23:49.695Z",
       "estado": "ok"
     },
     {
@@ -104,8 +104,8 @@
       "fechaPublicacion": "2026-11-04",
       "registros": 486,
       "bytes": 349528,
-      "sha256": "41d1c8b0eea7167bfdcc114bcd1a6d35a4c507306365f37d1a46e83325b5df4c",
-      "actualizado": "2026-12-27T17:17:09.486Z",
+      "sha256": "1ca1ecccb320f9db52c89d8c2e4625498e79482171e18a57898773ef525887d1",
+      "actualizado": "2026-12-28T21:23:49.925Z",
       "estado": "ok"
     },
     {
@@ -119,8 +119,8 @@
       "fechaPublicacion": "2026-12-16",
       "registros": 8009,
       "bytes": 2506783,
-      "sha256": "ba60f6e1b06e6986168c31a0d4106b4725ec6dcbe146ebd996dad178a2515f7e",
-      "actualizado": "2026-12-27T17:17:13.269Z",
+      "sha256": "efa58de16865271759f92268b098f569d38546124d8cafd42d869ec169a15e71",
+      "actualizado": "2026-12-28T21:23:54.944Z",
       "estado": "ok"
     },
     {
@@ -134,8 +134,8 @@
       "fechaPublicacion": "2026-12-23",
       "registros": 6478,
       "bytes": 4295713,
-      "sha256": "f25246271fcad1e92fe2876062eb5b60e77d4b62d71dfee27e4c28784e0305c8",
-      "actualizado": "2026-12-27T17:17:37.567Z",
+      "sha256": "cb9df6282d767e817600a9f4e5a3aa44b4eaef24b6824261ba465dc00b7b643b",
+      "actualizado": "2026-12-28T21:24:26.288Z",
       "estado": "ok"
     }
   ]
